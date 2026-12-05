@@ -74,7 +74,7 @@ jobs:
       - name: Encode range to mp4
         working-directory: remotion
         run: |
-          ls "frames-${{ matrix.name }}"/element-*.jpeg | sort -t- -k2 -n | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ls "$PWD"/frames-${{ matrix.name }}/element-*.jpeg | sort -t- -k2 -n | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
           ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -framerate 30 -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
           GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
           echo "range ${{ matrix.range }} encoded, frames=$GOT"
@@ -110,7 +110,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Concatenate, mux audio, QA
         run: |
-          ls ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ls "$PWD"/ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
           ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -c copy silent.mp4
           ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest hindenburg-video.mp4
           ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate -of default=nw=1 hindenburg-video.mp4
