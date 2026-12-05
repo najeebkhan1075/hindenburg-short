@@ -63,12 +63,20 @@ jobs:
           trap 'kill $SRV 2>/dev/null || true' EXIT
           sleep 1
           SERVE_URL=http://127.0.0.1:8931 node scripts/render-frames.mjs "frames-${{ matrix.name }}" "${{ matrix.range }}"
+      - name: Upload frames backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/frames-${{ matrix.name }}/
+          retention-days: 7
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Encode range to mp4
         working-directory: remotion
         run: |
           ls "frames-${{ matrix.name }}"/element-*.jpeg | sort -t- -k2 -n | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
           ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -framerate 30 -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
-          GOT=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
           echo "range ${{ matrix.range }} encoded, frames=$GOT"
           test "$GOT" = "$(python3 -c "a,b=map(int,'${{ matrix.range }}'.split('-')); print(b-a+1)")"
       - name: Upload range mp4
@@ -98,6 +106,8 @@ jobs:
           pattern: range-*
           merge-multiple: true
           path: ranges
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Concatenate, mux audio, QA
         run: |
           ls ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
