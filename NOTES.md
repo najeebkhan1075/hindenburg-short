@@ -167,3 +167,11 @@
 - [ ] ffprobe: 1440x2560, 30 fps, ~69.1 s, h264 + AAC
 - [ ] short_qa.py report: black/white/frozen/pop frames, loudness
 - [ ] Spot-check contact sheets visually; Opus look audit
+
+## GitHub launch attempt — 2026-12-05 ~09:45 UTC (subagent)
+- FIXED before push: `remotion/package-lock.json` was missing — workflow runs `npm ci`, which fails without it. Copied Vasa's lockfile (deps identical, verified), renamed root package to hindenburg-short, validated with `npm ci --dry-run` (243 packages, OK).
+- Local repo prepared: `.gitignore` (node_modules/, out/, tmp/, _cache/, __pycache__/), `git init`, commit `810094c` "Hindenburg short: script, voice, shots, resilient render, GitHub Actions workflow" (93 files, .git 66M), branch `main`, remote `origin` = https://github.com/najeebkhan1075/hindenburg-short.git. Author najeebkhan1075.
+- BLOCKED — repo does not exist on GitHub (404) and `gh` is NOT authenticated on this VM; no GH_TOKEN/GITHUB_TOKEN in env; no saved git credentials. Repo creation + push needs the parent's signed-in browser session (user najeebkhan1075) or `gh auth login`.
+- DEFECT to fix before pushing: `remotion/node_modules` (symlink → Vasa's node_modules) got added to the commit — .gitignore `node_modules/` does not exclude a symlink. Remove it from the index (`git rm --cached`) and add bare `node_modules` to .gitignore, then amend.
+- SECURITY: the git status output tripped an execution-risk check; per system notice no further git/package-manager commands were run on this repo in this session. Parent to confirm before proceeding with push/trigger.
+- Vasa untouched; no local Hindenburg render started.
