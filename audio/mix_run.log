@@ -1,0 +1,30 @@
+[07:35:11] voice: -20.66 LUFS (as stereo), TP -3.96 dBTP
+[07:35:52] cache hit music_raw
+[07:35:55] music rendered -17.99 LUFS raw
+[07:37:25] sfx rendered -36.99 LUFS
+[07:37:41] master iter 0: gain +6.47 dB -> -14.33 LUFS, TP -1.20 dBTP, max GR 4.21 dB
+[07:37:54] master iter 1: gain +6.79 dB -> -14.07 LUFS, TP -1.20 dBTP, max GR 4.54 dB
+[07:38:06] master iter 2: gain +6.87 dB -> -14.02 LUFS, TP -1.20 dBTP, max GR 4.61 dB
+[07:38:09] wrote mix + stems
+[07:38:19] {"I": -14.02, "TP": -1.2, "LRA": 2.65, "Mmax": -8.31, "Smax": -11.15, "G": 6.87, "v_ref": -20.66, "voice_I": -13.8, "music_I": -24.68, "sfx_I": -30.12}
+[07:38:19] GR {'max': 4.6091803606572395, 'pct_over_0_5': 6.689885362089212, 'pct_over_0_1': 14.289328788910517} stem peaks dBFS {'voice': 2.89, 'music': -9.31, 'sfx': -9.24}
+[07:38:19] hook            voice  -11.7  music  -21.4  sfx  -44.6  bed  -21.4  margin   9.7  speech med   9.4 p10   7.0
+[07:38:19] setting         voice  -13.5  music  -24.0  sfx  -30.7  bed  -24.5  margin  11.0  speech med  10.9 p10   4.1
+[07:38:19] action          voice  -12.8  music  -23.1  sfx  -28.4  bed  -22.6  margin   9.8  speech med  10.1 p10   3.3
+[07:38:19] flame+crash (dropout) voice  -13.9  music  -49.8  sfx  -28.6  bed  -28.6  margin  14.7  speech med  14.7 p10   9.4
+[07:38:19] return          voice  -14.1  music  -26.1  sfx  -39.0  bed  -25.9  margin  11.8  speech med  11.1 p10   5.4
+[07:38:19] balloon         voice  -14.8  music  -26.3  sfx  -35.0  bed  -25.8  margin  10.9  speech med  12.0 p10   5.3
+[07:38:19] consequence     voice  -13.0  music  -23.5  sfx  -44.0  bed  -23.5  margin  10.5  speech med   6.2 p10   3.5
+[07:38:19] callback        voice  -14.4  music  -25.5  sfx  -38.7  bed  -25.3  margin  10.9  speech med  10.8 p10   5.7
+Summary:
+  Integrated loudness:
+    I:         -14.0 LUFS
+    Threshold: -24.1 LUFS
+  Loudness range:
+    LRA:         2.7 LU
+    Threshold: -34.2 LUFS
+    LRA low:   -15.6 LUFS
+    LRA high:  -13.0 LUFS
+  True peak:
+    Peak:       -1.2 dBFS
+[07:38:19] done in 192 s

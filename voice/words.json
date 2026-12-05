@@ -1,0 +1,1237 @@
+[
+ {
+  "word": "Germany",
+  "start": 0.0,
+  "end": 0.293
+ },
+ {
+  "word": "built",
+  "start": 0.333,
+  "end": 0.552
+ },
+ {
+  "word": "the",
+  "start": 0.592,
+  "end": 0.738
+ },
+ {
+  "word": "biggest",
+  "start": 0.778,
+  "end": 1.071
+ },
+ {
+  "word": "airship",
+  "start": 1.111,
+  "end": 1.403
+ },
+ {
+  "word": "ever",
+  "start": 1.443,
+  "end": 1.626
+ },
+ {
+  "word": "flown",
+  "start": 1.666,
+  "end": 1.885
+ },
+ {
+  "word": "and",
+  "start": 1.925,
+  "end": 2.072
+ },
+ {
+  "word": "it",
+  "start": 2.112,
+  "end": 2.221
+ },
+ {
+  "word": "burned",
+  "start": 2.261,
+  "end": 2.517
+ },
+ {
+  "word": "to",
+  "start": 2.557,
+  "end": 2.667
+ },
+ {
+  "word": "the",
+  "start": 2.707,
+  "end": 2.853
+ },
+ {
+  "word": "ground",
+  "start": 2.893,
+  "end": 3.149
+ },
+ {
+  "word": "in",
+  "start": 3.189,
+  "end": 3.299
+ },
+ {
+  "word": "thirty-four",
+  "start": 3.339,
+  "end": 3.778
+ },
+ {
+  "word": "seconds.",
+  "start": 3.818,
+  "end": 4.147
+ },
+ {
+  "word": "Lakehurst,",
+  "start": 4.147,
+  "end": 4.647
+ },
+ {
+  "word": "New",
+  "start": 4.687,
+  "end": 4.869
+ },
+ {
+  "word": "Jersey,",
+  "start": 4.909,
+  "end": 5.273
+ },
+ {
+  "word": "May",
+  "start": 5.313,
+  "end": 5.495
+ },
+ {
+  "word": "sixth,",
+  "start": 5.535,
+  "end": 5.853
+ },
+ {
+  "word": "nineteen",
+  "start": 5.893,
+  "end": 6.303
+ },
+ {
+  "word": "thirty-seven.",
+  "start": 6.343,
+  "end": 6.979
+ },
+ {
+  "word": "The",
+  "start": 6.979,
+  "end": 7.126
+ },
+ {
+  "word": "Hindenburg",
+  "start": 7.166,
+  "end": 7.57
+ },
+ {
+  "word": "was",
+  "start": 7.61,
+  "end": 7.757
+ },
+ {
+  "word": "eight",
+  "start": 7.797,
+  "end": 8.017
+ },
+ {
+  "word": "hundred",
+  "start": 8.057,
+  "end": 8.351
+ },
+ {
+  "word": "and",
+  "start": 8.391,
+  "end": 8.538
+ },
+ {
+  "word": "four",
+  "start": 8.578,
+  "end": 8.762
+ },
+ {
+  "word": "feet",
+  "start": 8.802,
+  "end": 8.985
+ },
+ {
+  "word": "long,",
+  "start": 9.025,
+  "end": 9.246
+ },
+ {
+  "word": "longer",
+  "start": 9.286,
+  "end": 9.543
+ },
+ {
+  "word": "than",
+  "start": 9.583,
+  "end": 9.766
+ },
+ {
+  "word": "three",
+  "start": 9.806,
+  "end": 10.027
+ },
+ {
+  "word": "jumbo",
+  "start": 10.067,
+  "end": 10.287
+ },
+ {
+  "word": "jets,",
+  "start": 10.327,
+  "end": 10.547
+ },
+ {
+  "word": "with",
+  "start": 10.587,
+  "end": 10.771
+ },
+ {
+  "word": "dining",
+  "start": 10.811,
+  "end": 11.068
+ },
+ {
+  "word": "rooms",
+  "start": 11.108,
+  "end": 11.328
+ },
+ {
+  "word": "and",
+  "start": 11.368,
+  "end": 11.515
+ },
+ {
+  "word": "cabins",
+  "start": 11.555,
+  "end": 11.812
+ },
+ {
+  "word": "for",
+  "start": 11.852,
+  "end": 11.999
+ },
+ {
+  "word": "thirty-six",
+  "start": 12.039,
+  "end": 12.443
+ },
+ {
+  "word": "passengers.",
+  "start": 12.483,
+  "end": 12.924
+ },
+ {
+  "word": "It",
+  "start": 12.924,
+  "end": 13.057
+ },
+ {
+  "word": "had",
+  "start": 13.097,
+  "end": 13.275
+ },
+ {
+  "word": "crossed",
+  "start": 13.315,
+  "end": 13.671
+ },
+ {
+  "word": "the",
+  "start": 13.711,
+  "end": 13.889
+ },
+ {
+  "word": "Atlantic",
+  "start": 13.929,
+  "end": 14.33
+ },
+ {
+  "word": "seventeen",
+  "start": 14.37,
+  "end": 14.814
+ },
+ {
+  "word": "times.",
+  "start": 14.854,
+  "end": 15.166
+ },
+ {
+  "word": "After",
+  "start": 15.166,
+  "end": 15.46
+ },
+ {
+  "word": "three",
+  "start": 15.5,
+  "end": 15.795
+ },
+ {
+  "word": "days",
+  "start": 15.835,
+  "end": 16.08
+ },
+ {
+  "word": "in",
+  "start": 16.12,
+  "end": 16.268
+ },
+ {
+  "word": "the",
+  "start": 16.308,
+  "end": 16.504
+ },
+ {
+  "word": "air,",
+  "start": 16.544,
+  "end": 16.789
+ },
+ {
+  "word": "it",
+  "start": 16.829,
+  "end": 16.977
+ },
+ {
+  "word": "came",
+  "start": 17.017,
+  "end": 17.262
+ },
+ {
+  "word": "in",
+  "start": 17.302,
+  "end": 17.449
+ },
+ {
+  "word": "to",
+  "start": 17.489,
+  "end": 17.637
+ },
+ {
+  "word": "land.",
+  "start": 17.677,
+  "end": 17.971
+ },
+ {
+  "word": "The",
+  "start": 17.971,
+  "end": 18.158
+ },
+ {
+  "word": "ground",
+  "start": 18.198,
+  "end": 18.524
+ },
+ {
+  "word": "crew",
+  "start": 18.564,
+  "end": 18.798
+ },
+ {
+  "word": "caught",
+  "start": 18.838,
+  "end": 19.164
+ },
+ {
+  "word": "the",
+  "start": 19.204,
+  "end": 19.391
+ },
+ {
+  "word": "ropes.",
+  "start": 19.431,
+  "end": 19.757
+ },
+ {
+  "word": "A",
+  "start": 19.757,
+  "end": 19.863
+ },
+ {
+  "word": "small",
+  "start": 19.903,
+  "end": 20.218
+ },
+ {
+  "word": "flame",
+  "start": 20.258,
+  "end": 20.574
+ },
+ {
+  "word": "appeared",
+  "start": 20.614,
+  "end": 21.088
+ },
+ {
+  "word": "at",
+  "start": 21.128,
+  "end": 21.286
+ },
+ {
+  "word": "the",
+  "start": 21.326,
+  "end": 21.536
+ },
+ {
+  "word": "tail.",
+  "start": 21.576,
+  "end": 21.892
+ },
+ {
+  "word": "Then",
+  "start": 21.892,
+  "end": 22.126
+ },
+ {
+  "word": "the",
+  "start": 22.166,
+  "end": 22.354
+ },
+ {
+  "word": "fire",
+  "start": 22.394,
+  "end": 22.628
+ },
+ {
+  "word": "raced",
+  "start": 22.668,
+  "end": 22.95
+ },
+ {
+  "word": "forward,",
+  "start": 22.99,
+  "end": 23.411
+ },
+ {
+  "word": "cell",
+  "start": 23.451,
+  "end": 23.686
+ },
+ {
+  "word": "by",
+  "start": 23.726,
+  "end": 23.866
+ },
+ {
+  "word": "cell.",
+  "start": 23.906,
+  "end": 24.188
+ },
+ {
+  "word": "The",
+  "start": 24.188,
+  "end": 24.43
+ },
+ {
+  "word": "tail",
+  "start": 24.47,
+  "end": 24.772
+ },
+ {
+  "word": "dropped.",
+  "start": 24.812,
+  "end": 25.357
+ },
+ {
+  "word": "The",
+  "start": 25.357,
+  "end": 25.676
+ },
+ {
+  "word": "nose",
+  "start": 25.716,
+  "end": 26.114
+ },
+ {
+  "word": "rose.",
+  "start": 26.154,
+  "end": 26.633
+ },
+ {
+  "word": "The",
+  "start": 26.633,
+  "end": 26.834
+ },
+ {
+  "word": "whole",
+  "start": 26.874,
+  "end": 27.175
+ },
+ {
+  "word": "ship",
+  "start": 27.215,
+  "end": 27.466
+ },
+ {
+  "word": "fell",
+  "start": 27.506,
+  "end": 27.757
+ },
+ {
+  "word": "from",
+  "start": 27.797,
+  "end": 28.048
+ },
+ {
+  "word": "the",
+  "start": 28.088,
+  "end": 28.289
+ },
+ {
+  "word": "sky.",
+  "start": 28.329,
+  "end": 28.58
+ },
+ {
+  "word": "In",
+  "start": 28.58,
+  "end": 28.688
+ },
+ {
+  "word": "about",
+  "start": 28.728,
+  "end": 28.945
+ },
+ {
+  "word": "thirty-four",
+  "start": 28.985,
+  "end": 29.419
+ },
+ {
+  "word": "seconds,",
+  "start": 29.459,
+  "end": 29.784
+ },
+ {
+  "word": "the",
+  "start": 29.824,
+  "end": 29.969
+ },
+ {
+  "word": "pride",
+  "start": 30.009,
+  "end": 30.226
+ },
+ {
+  "word": "of",
+  "start": 30.266,
+  "end": 30.374
+ },
+ {
+  "word": "Germany",
+  "start": 30.414,
+  "end": 30.704
+ },
+ {
+  "word": "was",
+  "start": 30.744,
+  "end": 30.888
+ },
+ {
+  "word": "a",
+  "start": 30.928,
+  "end": 31.001
+ },
+ {
+  "word": "skeleton",
+  "start": 31.041,
+  "end": 31.366
+ },
+ {
+  "word": "of",
+  "start": 31.406,
+  "end": 31.514
+ },
+ {
+  "word": "smoking",
+  "start": 31.554,
+  "end": 31.844
+ },
+ {
+  "word": "metal",
+  "start": 31.884,
+  "end": 32.101
+ },
+ {
+  "word": "on",
+  "start": 32.141,
+  "end": 32.249
+ },
+ {
+  "word": "the",
+  "start": 32.289,
+  "end": 32.434
+ },
+ {
+  "word": "field.",
+  "start": 32.474,
+  "end": 32.727
+ },
+ {
+  "word": "Luckily,",
+  "start": 32.727,
+  "end": 33.061
+ },
+ {
+  "word": "sixty-two",
+  "start": 33.101,
+  "end": 33.473
+ },
+ {
+  "word": "of",
+  "start": 33.513,
+  "end": 33.624
+ },
+ {
+  "word": "the",
+  "start": 33.664,
+  "end": 33.813
+ },
+ {
+  "word": "ninety-seven",
+  "start": 33.853,
+  "end": 34.336
+ },
+ {
+  "word": "people",
+  "start": 34.376,
+  "end": 34.636
+ },
+ {
+  "word": "on",
+  "start": 34.676,
+  "end": 34.787
+ },
+ {
+  "word": "board",
+  "start": 34.827,
+  "end": 35.05
+ },
+ {
+  "word": "walked",
+  "start": 35.09,
+  "end": 35.35
+ },
+ {
+  "word": "away,",
+  "start": 35.39,
+  "end": 35.613
+ },
+ {
+  "word": "some",
+  "start": 35.653,
+  "end": 35.839
+ },
+ {
+  "word": "stepping",
+  "start": 35.879,
+  "end": 36.213
+ },
+ {
+  "word": "calmly",
+  "start": 36.253,
+  "end": 36.513
+ },
+ {
+  "word": "off",
+  "start": 36.553,
+  "end": 36.702
+ },
+ {
+  "word": "the",
+  "start": 36.742,
+  "end": 36.891
+ },
+ {
+  "word": "burning",
+  "start": 36.931,
+  "end": 37.228
+ },
+ {
+  "word": "ship.",
+  "start": 37.268,
+  "end": 37.491
+ },
+ {
+  "word": "Unluckily,",
+  "start": 37.491,
+  "end": 37.896
+ },
+ {
+  "word": "thirty-six",
+  "start": 37.936,
+  "end": 38.342
+ },
+ {
+  "word": "people",
+  "start": 38.382,
+  "end": 38.64
+ },
+ {
+  "word": "did",
+  "start": 38.68,
+  "end": 38.828
+ },
+ {
+  "word": "not,",
+  "start": 38.868,
+  "end": 39.052
+ },
+ {
+  "word": "and",
+  "start": 39.092,
+  "end": 39.24
+ },
+ {
+  "word": "the",
+  "start": 39.28,
+  "end": 39.428
+ },
+ {
+  "word": "radio",
+  "start": 39.468,
+  "end": 39.689
+ },
+ {
+  "word": "man",
+  "start": 39.729,
+  "end": 39.876
+ },
+ {
+  "word": "watching",
+  "start": 39.916,
+  "end": 40.248
+ },
+ {
+  "word": "it",
+  "start": 40.288,
+  "end": 40.399
+ },
+ {
+  "word": "cried,",
+  "start": 40.439,
+  "end": 40.697
+ },
+ {
+  "word": "\"Oh,",
+  "start": 40.737,
+  "end": 40.922
+ },
+ {
+  "word": "the",
+  "start": 40.962,
+  "end": 41.109
+ },
+ {
+  "word": "humanity!\"",
+  "start": 41.149,
+  "end": 41.555
+ },
+ {
+  "word": "The",
+  "start": 41.595,
+  "end": 41.743
+ },
+ {
+  "word": "Hindenburg",
+  "start": 41.783,
+  "end": 42.188
+ },
+ {
+  "word": "was",
+  "start": 42.228,
+  "end": 42.376
+ },
+ {
+  "word": "filled",
+  "start": 42.416,
+  "end": 42.674
+ },
+ {
+  "word": "with",
+  "start": 42.714,
+  "end": 42.898
+ },
+ {
+  "word": "hydrogen,",
+  "start": 42.938,
+  "end": 43.307
+ },
+ {
+  "word": "the",
+  "start": 43.347,
+  "end": 43.495
+ },
+ {
+  "word": "lightest",
+  "start": 43.535,
+  "end": 43.867
+ },
+ {
+  "word": "gas",
+  "start": 43.907,
+  "end": 44.054
+ },
+ {
+  "word": "there",
+  "start": 44.094,
+  "end": 44.316
+ },
+ {
+  "word": "is",
+  "start": 44.356,
+  "end": 44.466
+ },
+ {
+  "word": "and",
+  "start": 44.506,
+  "end": 44.654
+ },
+ {
+  "word": "one",
+  "start": 44.694,
+  "end": 44.842
+ },
+ {
+  "word": "of",
+  "start": 44.882,
+  "end": 44.992
+ },
+ {
+  "word": "the",
+  "start": 45.032,
+  "end": 45.18
+ },
+ {
+  "word": "most",
+  "start": 45.22,
+  "end": 45.404
+ },
+ {
+  "word": "flammable.",
+  "start": 45.444,
+  "end": 45.85
+ },
+ {
+  "word": "It",
+  "start": 45.85,
+  "end": 45.982
+ },
+ {
+  "word": "is",
+  "start": 46.022,
+  "end": 46.155
+ },
+ {
+  "word": "like",
+  "start": 46.195,
+  "end": 46.416
+ },
+ {
+  "word": "filling",
+  "start": 46.456,
+  "end": 46.809
+ },
+ {
+  "word": "a",
+  "start": 46.849,
+  "end": 46.937
+ },
+ {
+  "word": "balloon",
+  "start": 46.977,
+  "end": 47.33
+ },
+ {
+  "word": "with",
+  "start": 47.37,
+  "end": 47.591
+ },
+ {
+  "word": "the",
+  "start": 47.631,
+  "end": 47.808
+ },
+ {
+  "word": "gas",
+  "start": 47.848,
+  "end": 48.025
+ },
+ {
+  "word": "from",
+  "start": 48.065,
+  "end": 48.285
+ },
+ {
+  "word": "a",
+  "start": 48.325,
+  "end": 48.414
+ },
+ {
+  "word": "stove.",
+  "start": 48.454,
+  "end": 48.763
+ },
+ {
+  "word": "One",
+  "start": 48.763,
+  "end": 48.974
+ },
+ {
+  "word": "tiny",
+  "start": 49.014,
+  "end": 49.277
+ },
+ {
+  "word": "spark",
+  "start": 49.317,
+  "end": 49.634
+ },
+ {
+  "word": "is",
+  "start": 49.674,
+  "end": 49.832
+ },
+ {
+  "word": "enough,",
+  "start": 49.872,
+  "end": 50.293
+ },
+ {
+  "word": "and",
+  "start": 50.333,
+  "end": 50.544
+ },
+ {
+  "word": "the",
+  "start": 50.584,
+  "end": 50.795
+ },
+ {
+  "word": "fire",
+  "start": 50.835,
+  "end": 51.099
+ },
+ {
+  "word": "feeds",
+  "start": 51.139,
+  "end": 51.455
+ },
+ {
+  "word": "itself.",
+  "start": 51.495,
+  "end": 51.917
+ },
+ {
+  "word": "The",
+  "start": 51.917,
+  "end": 52.161
+ },
+ {
+  "word": "exact",
+  "start": 52.201,
+  "end": 52.568
+ },
+ {
+  "word": "spark",
+  "start": 52.608,
+  "end": 52.974
+ },
+ {
+  "word": "was",
+  "start": 53.014,
+  "end": 53.258
+ },
+ {
+  "word": "never",
+  "start": 53.298,
+  "end": 53.665
+ },
+ {
+  "word": "found.",
+  "start": 53.705,
+  "end": 54.132
+ },
+ {
+  "word": "The",
+  "start": 54.132,
+  "end": 54.298
+ },
+ {
+  "word": "leading",
+  "start": 54.338,
+  "end": 54.669
+ },
+ {
+  "word": "idea",
+  "start": 54.709,
+  "end": 54.915
+ },
+ {
+  "word": "is",
+  "start": 54.955,
+  "end": 55.079
+ },
+ {
+  "word": "static",
+  "start": 55.119,
+  "end": 55.409
+ },
+ {
+  "word": "electricity,",
+  "start": 55.449,
+  "end": 55.987
+ },
+ {
+  "word": "built",
+  "start": 56.027,
+  "end": 56.275
+ },
+ {
+  "word": "up",
+  "start": 56.315,
+  "end": 56.439
+ },
+ {
+  "word": "in",
+  "start": 56.479,
+  "end": 56.603
+ },
+ {
+  "word": "flight,",
+  "start": 56.643,
+  "end": 56.974
+ },
+ {
+  "word": "meeting",
+  "start": 57.014,
+  "end": 57.345
+ },
+ {
+  "word": "the",
+  "start": 57.385,
+  "end": 57.55
+ },
+ {
+  "word": "flammable",
+  "start": 57.59,
+  "end": 58.004
+ },
+ {
+  "word": "paint",
+  "start": 58.044,
+  "end": 58.292
+ },
+ {
+  "word": "on",
+  "start": 58.332,
+  "end": 58.456
+ },
+ {
+  "word": "its",
+  "start": 58.496,
+  "end": 58.662
+ },
+ {
+  "word": "skin.",
+  "start": 58.702,
+  "end": 58.95
+ },
+ {
+  "word": "After",
+  "start": 58.95,
+  "end": 59.192
+ },
+ {
+  "word": "that,",
+  "start": 59.232,
+  "end": 59.474
+ },
+ {
+  "word": "no",
+  "start": 59.514,
+  "end": 59.635
+ },
+ {
+  "word": "one",
+  "start": 59.675,
+  "end": 59.836
+ },
+ {
+  "word": "ever",
+  "start": 59.876,
+  "end": 60.077
+ },
+ {
+  "word": "carried",
+  "start": 60.117,
+  "end": 60.44
+ },
+ {
+  "word": "passengers",
+  "start": 60.48,
+  "end": 60.923
+ },
+ {
+  "word": "in",
+  "start": 60.963,
+  "end": 61.084
+ },
+ {
+  "word": "a",
+  "start": 61.124,
+  "end": 61.205
+ },
+ {
+  "word": "hydrogen",
+  "start": 61.245,
+  "end": 61.607
+ },
+ {
+  "word": "airship",
+  "start": 61.647,
+  "end": 61.97
+ },
+ {
+  "word": "again.",
+  "start": 62.01,
+  "end": 62.292
+ },
+ {
+  "word": "It",
+  "start": 62.292,
+  "end": 62.462
+ },
+ {
+  "word": "flew",
+  "start": 62.502,
+  "end": 62.786
+ },
+ {
+  "word": "for",
+  "start": 62.826,
+  "end": 63.053
+ },
+ {
+  "word": "just",
+  "start": 63.093,
+  "end": 63.377
+ },
+ {
+  "word": "one",
+  "start": 63.417,
+  "end": 63.644
+ },
+ {
+  "word": "year.",
+  "start": 63.684,
+  "end": 64.024
+ },
+ {
+  "word": "It",
+  "start": 64.024,
+  "end": 64.134
+ },
+ {
+  "word": "is",
+  "start": 64.174,
+  "end": 64.285
+ },
+ {
+  "word": "still",
+  "start": 64.325,
+  "end": 64.545
+ },
+ {
+  "word": "the",
+  "start": 64.585,
+  "end": 64.732
+ },
+ {
+  "word": "most",
+  "start": 64.772,
+  "end": 64.955
+ },
+ {
+  "word": "famous",
+  "start": 64.995,
+  "end": 65.252
+ },
+ {
+  "word": "airship",
+  "start": 65.292,
+  "end": 65.586
+ },
+ {
+  "word": "in",
+  "start": 65.626,
+  "end": 65.736
+ },
+ {
+  "word": "the",
+  "start": 65.776,
+  "end": 65.923
+ },
+ {
+  "word": "world",
+  "start": 65.963,
+  "end": 66.183
+ },
+ {
+  "word": "famous",
+  "start": 66.223,
+  "end": 66.48
+ },
+ {
+  "word": "for",
+  "start": 66.52,
+  "end": 66.667
+ },
+ {
+  "word": "the",
+  "start": 66.707,
+  "end": 66.854
+ },
+ {
+  "word": "thirty-four",
+  "start": 66.894,
+  "end": 67.335
+ },
+ {
+  "word": "seconds",
+  "start": 67.375,
+  "end": 67.669
+ },
+ {
+  "word": "that",
+  "start": 67.709,
+  "end": 67.892
+ },
+ {
+  "word": "ended",
+  "start": 67.932,
+  "end": 68.152
+ },
+ {
+  "word": "the",
+  "start": 68.192,
+  "end": 68.339
+ },
+ {
+  "word": "age",
+  "start": 68.379,
+  "end": 68.526
+ },
+ {
+  "word": "of",
+  "start": 68.566,
+  "end": 68.676
+ },
+ {
+  "word": "airships.",
+  "start": 68.716,
+  "end": 69.083
+ }
+]
